@@ -1,0 +1,31 @@
+{
+  "name": "developer-portfolio",
+  "description": "Portfolio of Harish Mallela",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "start": "vite preview --host 0.0.0.0",
+    "preview": "vite preview --host 0.0.0.0",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@emailjs/browser": "^4.3.1",
+    "lottie-react": "^2.4.0",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-fast-marquee": "^1.6.2",
+    "react-icons": "^4.11.0",
+    "react-toastify": "^10.0.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "latest",
+    "autoprefixer": "latest",
+    "eslint": "^10.16.0",
+    "postcss": "latest",
+    "sass": "^1.69.5",
+    "tailwindcss": "^3.4.19",
+    "vite": "latest"
+  }
+}
